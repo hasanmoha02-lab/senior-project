@@ -35,3 +35,34 @@ The project explores the impact of technical indicators, liquidity indicators, a
 
 ## Project Status
 The academic project is currently in progress. The full report and detailed experimental results are not publicly available at this stage.
+## How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/hasanmoha02-lab/senior-project.git
+cd senior-project
+```
+
+2. Install the required libraries:
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+3. Run the Python script:
+
+```bash
+python3 XRP_Price_Prediction.py
+```
+
+## Dataset
+
+The historical XRP/USDT daily market data is included in the repository as `Binance_XRPUSDT_d.csv`.
+
+## Output
+
+The experimental results are saved in the `XRP_MI_45_Results` folder in the user's home directory.
+
+Note: Training all models may take considerable time.
+
