@@ -19,7 +19,14 @@ The project explores the impact of technical indicators, liquidity indicators, a
 - Mutual Information feature selection
 - Model training and evaluation
 - Comparative performance analysis
+- 
+## Mutual Information (MI) Feature Selection
 
+Mutual Information (MI) is a central component of this project. It is used to select relevant technical features based on their relationship with the next-day XRP closing price.
+
+The study investigates different MI thresholds while maintaining five basic market features and evaluating different combinations of liquidity indicators.
+
+The objective is to assess the impact of feature selection and liquidity indicators on the predictive performance of machine learning and deep learning models.
 ## Evaluation Metrics
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
